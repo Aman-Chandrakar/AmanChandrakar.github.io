@@ -1,0 +1,92 @@
+---
+layout: none
+title: Aman Chandrakar | Semiconductor Device Research
+permalink: /
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aman Chandrakar, Notre Dame electrical engineering PhD researcher in oxide transistors, 3D DRAM and semiconductor process development.">
+<title>{{ page.title | escape }}</title>
+<style>
+:root { color-scheme: dark; --bg:#101719; --panel:#192426; --ink:#f1f5ed; --muted:#b8c6c1; --accent:#cbf37b; --line:#354649; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font: 17px/1.65 system-ui,sans-serif; }
+a { color:var(--accent); text-underline-offset:.24em; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:5px; }
+.shell { width:min(1120px,calc(100% - 44px)); margin:auto; }
+nav, .links { display:flex; align-items:center; flex-wrap:wrap; gap:12px 24px; }
+nav { padding:22px 0; border-bottom:1px solid var(--line); }
+nav a { color:var(--ink); text-decoration:none; font-size:.9rem; }
+nav a:first-child { color:var(--accent); font-weight:750; margin-right:auto; }
+.hero { display:grid; grid-template-columns:1.6fr 1fr; gap:44px; align-items:center; padding:clamp(40px,8vw,110px) 0; }
+.eyebrow { font:600 .76rem/1.5 ui-monospace,monospace; text-transform:uppercase; letter-spacing:.12em; color:var(--accent); margin:0 0 12px; }
+h1,h2,h3,p { margin-top:0; }
+h1 { font-size:clamp(3.2rem,9vw,7.2rem); letter-spacing:-.075em; line-height:.92; margin-bottom:24px; }
+.lead { font-size:clamp(1.15rem,2.2vw,1.55rem); color:var(--ink); max-width:37ch; line-height:1.45; }
+p { color:var(--muted); }
+.hero .links { margin-top:24px; }
+.button { display:inline-block; text-decoration:none; background:var(--accent); color:#17200c; padding:.55em 1em; border-radius:4px; font-weight:750; }
+figure { margin:0; }
+.portrait { background:linear-gradient(145deg,#243938,#152022); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+.portrait img { display:block; width:100%; aspect-ratio:4/4; object-fit:contain; }
+figcaption { padding:12px 16px; color:var(--muted); border-top:1px solid var(--line); font: .8rem/1.5 ui-monospace,monospace; }
+section { border-top:1px solid var(--line); padding:clamp(36px,6vw,74px) 0; }
+h2 { font-size:clamp(2rem,5vw,3.3rem); letter-spacing:-.045em; line-height:1.1; margin-bottom:26px; }
+h3 { font-size:1.28rem; line-height:1.25; margin-bottom:12px; }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.card { background:var(--panel); border:1px solid var(--line); padding:24px; border-radius:12px; }
+.card p:last-child { margin-bottom:0; }
+.result { display:block; color:var(--accent); font-weight:750; font-size:1.6rem; margin-bottom:4px; }
+.paper { display:grid; grid-template-columns:minmax(130px,1fr) 4fr; gap:14px; padding:17px 0; border-top:1px solid var(--line); }
+.paper p { margin:0; }
+.paper .eyebrow { margin-top:.35em; }
+footer { border-top:1px solid var(--line); padding:22px 0; color:var(--muted); font-size:.86rem; }
+@media(max-width:760px) { .hero,.grid { grid-template-columns:1fr; } .portrait { max-width:340px; } .hero { gap:24px; } }
+@media(max-width:480px) { .paper { grid-template-columns:1fr; gap:3px; } nav a:first-child { width:100%; } }
+@media print { :root { color-scheme:light; --bg:white; --panel:white; --ink:#101719; --muted:#344344; --accent:#234818; --line:#aebbb7; } nav,.portrait { display:none; } .hero { grid-template-columns:1fr; padding:16px 0; } section { padding:20px 0; } .card,.paper { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<div class="shell">
+<nav aria-label="Primary"><a href="#top">Aman Chandrakar</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
+<main id="top">
+<header class="hero">
+<div>
+<p class="eyebrow">Electrical Engineering PhD · University of Notre Dame</p>
+<h1>Aman<br>Chandrakar</h1>
+<p class="lead">I build and characterize oxide transistors for 3D memory.</p>
+<p>At Notre Dame, I work with Prof. Kai Ni on back-end-of-line compatible devices for stacked DRAM. I take devices from process flow to electrical measurement and use the results to decide what to change in the next fabrication run.</p>
+<p>Seeking Summer 2027 internships in semiconductor process development, device engineering, and memory R&amp;D.</p>
+<div class="links"><a class="button" href="#research">Explore my research</a><a href="https://www.linkedin.com/in/amanchandrakar1/">LinkedIn ↗</a></div>
+</div>
+<figure class="portrait"><img src="{{ '/assets/img/prof_pic_aman_white.svg' | relative_url }}" alt="Portrait of Aman Chandrakar" width="420" height="420"><figcaption>University of Notre Dame · Notre Dame, Indiana</figcaption></figure>
+</header>
+<section id="research" aria-labelledby="research-title">
+<p class="eyebrow">Research journey</p>
+<h2 id="research-title">From simulation to the cleanroom</h2>
+<div class="grid">
+<article class="card"><p class="eyebrow">IIT Indore · Device simulation</p><h3>Using capacitorless DRAM for in-memory computing</h3><p>I calibrated a 28 nm FDSOI double-gate MOSFET model in SILVACO ATLAS and used it to study how back-gate bias changes the write window and the read current of a two-transistor DRAM cell.</p><p><strong class="result">1.8× wider</strong>Simulated write window at a 1 V supply, from 0.43 to 0.77 V.</p></article>
+<article class="card"><p class="eyebrow">Notre Dame · Process integration</p><h3>Fabricating double-gate oxide transistors</h3><p>I developed a Ge-doped indium oxide TFT process and extended the integration flow to stacked 2T0C cells. I tuned the anneal for enhancement-mode operation and traced leakage and trap generation to process steps.</p><p><strong class="result">Two tiers</strong>Stacked memory cell process development with electrical characterization on a Keithley 4200.</p></article>
+<article class="card"><p class="eyebrow">Notre Dame · Device characterization</p><h3>Measuring and reducing contact resistance</h3><p>I combined a modified transfer-length method with gated van der Pauw measurements to check the resistance extraction. I used Python and MATLAB to automate the analysis and evaluated ultrathin ITO interlayers.</p><p><strong class="result">31% lower</strong>Measured width-normalized contact resistance, from 0.87 to 0.60 kΩ·µm at 1.5 V gate overdrive.</p></article>
+</div>
+</section>
+<section id="publications" aria-labelledby="papers-title">
+<h2 id="papers-title">Selected publications and talks</h2>
+<article class="paper"><p class="eyebrow">IEEE TED · 2026</p><div><h3><a href="https://doi.org/10.1109/TED.2026.3760763">Precise Contact Resistance Extraction and Interlayer Engineering in BEOL Compatible Ge-Doped In₂O₃ TFTs via Integrated Modified-TLM and V-gVDP Methods</a></h3><p>A. Chandrakar et al. · First author</p></div></article>
+<article class="paper"><p class="eyebrow">SSDM · 2026</p><div><h3>Optimizing Bits/Cell of Weight and Input for MAC Operation with 2T0C DRAM</h3><p>A. Chandrakar et al. · First-author oral presentation · Nagasaki, Japan</p></div></article>
+<article class="paper"><p class="eyebrow">IEDM · 2026</p><div><h3>Breaking the Mobility–Threshold-Voltage–Stability Tradeoff in Amorphous Indium Oxide through Anion–Cation Co-Doping</h3><p>X. Wang et al. · Co-author · Accepted</p></div></article>
+</section>
+<section aria-labelledby="skills-title"><h2 id="skills-title">How I work</h2><div class="grid">
+<div class="card"><h3>Fabrication</h3><p>ALD, sputtering, e-beam evaporation, photolithography, reactive-ion etching, lift-off, and thermal annealing.</p></div>
+<div class="card"><h3>Electrical characterization</h3><p>Keithley 4200-SCS, I–V and C–V, pulsed and temperature-dependent measurements, bias stability, TLM, and gated van der Pauw.</p></div>
+<div class="card"><h3>Modeling and analysis</h3><p>SILVACO ATLAS, Python, and MATLAB for device simulation, automated extraction, and measurement analysis.</p></div>
+</div></section>
+<section id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Get in touch</h2><p>For Summer 2027 internships or conversations about semiconductor devices and memory, email me or connect on LinkedIn.</p><div class="links"><a class="button" href="mailto:achandr2@nd.edu">Email Aman</a><a href="https://www.linkedin.com/in/amanchandrakar1/">LinkedIn ↗</a><a href="https://github.com/Aman-Chandrakar">GitHub ↗</a></div></section>
+</main>
+<footer>Aman Chandrakar · Electrical Engineering PhD researcher</footer>
+</div>
+</body>
+</html>
